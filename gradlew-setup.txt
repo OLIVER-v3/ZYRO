@@ -1,0 +1,1 @@
+Run `gradle wrapper --gradle-version 8.9` once from the project root, then commit gradlew, gradlew.bat and gradle/wrapper/* so GitHub Actions can build.
